@@ -1,0 +1,50 @@
+{
+    "name": "Time Sheet locators",
+    "webElements": [
+        {
+            "elementName": "timeSheetIcon",
+            "selectorValue": "//li[contains(.,'Time')]"
+        },
+        {
+            "elementName": "employeeName",
+            "selectorValue": "//div[@class='oxd-autocomplete-wrapper']//input[1]"
+        },
+        {
+            "elementName": "viewEmployeeButton",
+            "selectorValue": "//div[@class='oxd-form-actions']//button[@class='oxd-button oxd-button--medium oxd-button--secondary orangehrm-left-space']"
+        },
+        {
+            "elementName": "tableCardComplete",
+            "selectorValue": "//div[@class='oxd-table-body']//div[@class='oxd-table-card']"
+        },
+        {
+            "elementName": "getTable",
+            "selectorValue": "//div[@class='oxd-table-header']/div/div[2]"
+        },
+        {
+            "elementName": "getUsersTable",
+            "selectorValue": "//div[@class='oxd-table-header']/div/div[1]"
+        },
+        {
+            "elementName": "userTimePeriod",
+            "selectorValue": "//div[@class='oxd-table-body']//div[@class='oxd-table-cell oxd-padding-cell'][2]"
+        },
+        {
+            "elementName": "userName",
+            "selectorValue": "//div[@class='oxd-table-body']//div[@class='oxd-table-cell oxd-padding-cell'][1]"
+        },
+        {
+            "elementName": "usersDropDown",
+            "selectorValue": "//div[@class='oxd-input-group oxd-input-field-bottom-space']//div[@role='option'][placeHolder]"
+        },
+        {
+            "elementName": "getDropDownCount",
+            "selectorValue": "//div[@class='oxd-input-group oxd-input-field-bottom-space']//div[@role='option']"
+        },
+        {
+            "elementName": "assertUserHeader",
+            "selectorValue": "//h6[text()='Timesheet for hi aa']"
+        }
+
+    ]
+}

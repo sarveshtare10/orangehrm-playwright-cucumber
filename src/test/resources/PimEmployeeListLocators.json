@@ -1,0 +1,97 @@
+{
+    "name": "Pim Employee List Page",
+    "webElements": [
+        {
+            "elementName": "pimTab",
+            "selectorValue": "//span[text()='PIM']"
+        },
+        {
+            "elementName": "employeeListTab",
+            "selectorValue": "//a[normalize-space()='Employee List']"
+        },
+        {
+            "elementName": "addEmployeeTab",
+            "selectorValue": "//a[normalize-space()='Add Employee']"
+        },
+        {
+            "elementName": "employmentStatusDropdown",
+            "selectorValue": "//label[text()='Employment Status']/../following-sibling::div//div[@class='oxd-select-text-input']"
+        },
+        {
+            "elementName": "jobTitleDropdown",
+            "selectorValue": "//label[text()='Job Title']/../following-sibling::div//div[@class='oxd-select-text-input']"
+        },
+        {
+            "elementName": "subUnitDropdown",
+            "selectorValue": "//label[text()='Sub Unit']/../following-sibling::div//div[@class='oxd-select-text-input']"
+        },
+        {
+            "elementName": "employeeNameSearchInput",
+            "selectorValue": "//label[text()='Employee Name']/../following-sibling::div//input"
+        },
+        {
+            "elementName": "searchButton",
+            "selectorValue": "//button[normalize-space()='Search']"
+        },
+        {
+            "elementName": "firstNameInput",
+            "selectorValue": "//input[@name='firstName']"
+        },
+        {
+            "elementName": "middleNameInput",
+            "selectorValue": "//input[@name='middleName']"
+        },
+        {
+            "elementName": "lastNameInput",
+            "selectorValue": "//input[@name='lastName']"
+        },
+        {
+            "elementName": "saveButton",
+            "selectorValue": "//button[normalize-space()='Save']"
+        },
+        {
+            "elementName": "toastMessage",
+            "selectorValue": ".oxd-toast-content--success"
+        },
+        {
+            "elementName": "tableRecords",
+            "selectorValue": "//div[@class='oxd-table-card']"
+        },
+        {
+            "elementName": "deleteIcon",
+            "selectorValue": "//div[@class='oxd-table-cell-actions']//button[.//i[contains(@class, 'bi-trash')]]"
+        },
+        {
+            "elementName": "confirmDeleteButton",
+            "selectorValue": "//button[normalize-space()='Yes, Delete']"
+        },
+        {
+            "elementName": "noRecordsFoundText",
+            "selectorValue": "//span[text()='No Records Found']"
+        },
+        {
+            "elementName": "recordsFoundText",
+            "selectorValue": "//span[contains(., 'Record')]"
+        },
+        {
+            "elementName": "dropdownOptions",
+            "selectorValue": "[role='option']"
+        },
+        {
+            "elementName": "autocompleteList",
+            "selectorValue": "[role='listbox']"
+        },
+        {
+            "elementName": "employeeIdCell",
+            "selectorValue": "xpath=.//div[@role='cell'][2]"
+        },
+        {
+            "elementName": "employeeFirstNameCell",
+            "selectorValue": "xpath=.//div[@role='cell'][3]"
+        },
+        {
+            "elementName": "employeeLastNameCell",
+            "selectorValue": "xpath=.//div[@role='cell'][4]"
+        }
+    ]
+}

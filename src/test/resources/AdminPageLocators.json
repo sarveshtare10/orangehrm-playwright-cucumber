@@ -1,0 +1,105 @@
+{
+    "name": "Admin Page",
+    "webElements": [
+        {
+            "elementName": "adminTab",
+            "selectorValue": "//div[contains(@class,'oxd-sidepanel')]//ul//li[1]"
+        },
+        {
+            "elementName": "addBtn",
+            "selectorValue": "//button[@class='oxd-button oxd-button--medium oxd-button--secondary']"
+        },
+        {
+            "elementName": "pimTab",
+            "selectorValue": "//div[@class='oxd-sidepanel-body']//li[2]"
+        },
+        {
+            "elementName": "buzzTab",
+            "selectorValue": "//div[@class='oxd-sidepanel-body']//li[12]"
+        },
+        {
+            "elementName": "userField",
+            "selectorValue": "//div[@class='oxd-grid-item oxd-grid-item--gutters']//input[@class='oxd-input oxd-input--active']"
+        },
+        {
+            "elementName": "roleDropDown",
+            "selectorValue": "//div[contains(@class,'oxd-grid-item oxd-grid-item--gutters')][2]"
+        },
+        {
+            "elementName": "searchBtnAdmin",
+            "selectorValue": "//button[@class='oxd-button oxd-button--medium oxd-button--secondary orangehrm-left-space']"
+        },
+        {
+            "elementName": "systemUserTable",
+            "selectorValue": "//div[@class='oxd-table-body']"
+         },
+         {
+             "elementName": "tableCard",
+             "selectorValue": "//div[@class='oxd-table-body']//div[@class='oxd-table-card']//div[@class='oxd-table-cell oxd-padding-cell'][3]"
+         },
+         {
+            "elementName": "tableCardComplete",
+            "selectorValue": "//div[@class='oxd-table-body']//div[@class='oxd-table-card']"
+        },
+         {
+            "elementName": "tableColumn",
+            "selectorValue": "//div[@class='oxd-table-header-cell oxd-padding-cell oxd-table-th'][3]"
+         },
+         {
+            "elementName": "userAdminAssert",
+            "selectorValue": "//div[@class='oxd-table-cell oxd-padding-cell']"
+         },
+         {
+            "elementName": "userRoleLocator",
+            "selectorValue": "//div[@class='oxd-table-card'][placeHolder]/div/div[3]"
+         },
+         {
+            "elementName": "jobTab",
+            "selectorValue": "//div[@class='oxd-topbar-body']//li[2]"
+         },
+         {
+            "elementName": "selectFromJobTitleListOptions",
+            "selectorValue": "//ul[@class='oxd-dropdown-menu']//a[contains(., 'Job Titles')]"
+         },
+         {
+            "elementName": "usernameField",
+            "selectorValue": "//*[@id='app']/div[1]/div[2]/div[2]/div/div[1]/div[2]/form/div[1]/div/div[1]/div/div[2]/input"
+         },
+         {
+            "elementName": "usernameAssert",
+            "selectorValue": "//*[@id='app']/div[1]/div[2]/div[2]/div/div[2]/div[3]/div/div[2]/div/div/div[2]/div"
+         },
+         {
+            "elementName": "employeeNameInput",
+            "selectorValue": "input[placeholder='Type for hints...']"
+         },
+         {
+            "elementName": "autocompleteDropdown",
+            "selectorValue": "[role='listbox']"
+         },
+         {
+            "elementName": "statusDropdown",
+            "selectorValue": ".oxd-input-group:has-text('Status') .oxd-select-text"
+         },
+         {
+            "elementName": "statusOption",
+            "selectorValue": "[role='option']"
+         },
+         {
+            "elementName": "searchButton",
+            "selectorValue": "button:has-text('Search')"
+         },
+         {
+            "elementName": "resetButton",
+            "selectorValue": "button:has-text('Reset')"
+         },
+         {
+            "elementName": "recordsFoundMessage",
+            "selectorValue": ".orangehrm-horizontal-padding:has-text('Record')"
+         },
+         {
+            "elementName": "usernameInput",
+            "selectorValue": ".oxd-input-group:has-text('Username') input"
+         }
+    ]
+}
