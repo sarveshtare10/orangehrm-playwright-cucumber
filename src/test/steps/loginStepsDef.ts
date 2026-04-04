@@ -30,3 +30,5 @@ Then('The user is logged in.', async function () {
 Then('The user is not logged in.', async function () {
   await loginUserFunc.assertUserNotLoggedIn();
 });
+
+//Test

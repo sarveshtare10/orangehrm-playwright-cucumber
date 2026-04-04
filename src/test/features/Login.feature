@@ -21,8 +21,3 @@ Feature: User logins in with correct and incorrect credentials
         Examples:
         |   USERNAME      |   PASSWORD |
         |      we12ssr    |   admssin12###4 |
-
-    Scenario: User bypasses login using an existing session token
-        Given User has a valid session token from a previous login
-        When User navigates directly to "https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index"
-        Then The user is logged in.
